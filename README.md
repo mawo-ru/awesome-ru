@@ -49,6 +49,7 @@
 - [ru-clip](https://github.com/ai-forever/ru-clip) - Модель CLIP для русского языка, связывающая текст и изображения. Автор: Сбер AI.
 - [LightAutoML](https://github.com/sberbank-ai-lab/LightAutoML) - Фреймворк для автоматического создания моделей машинного обучения. Автор: Сбер AI Lab.
 - [DeepPavlov](https://github.com/deeppavlov/DeepPavlov) - Библиотека для разработки диалоговых AI систем и чат-ботов. Автор: МФТИ.
+- **[Linnex Contract Compare](https://github.com/zamb124/linnex-skills)** ![](https://img.shields.io/github/stars/zamb124/linnex-skills?style=flat-square) - Навык ИИ-агента для сверки условий договора с решениями из памяти проекта. Показывает оба источника. Нужен доступ к Linnex MCP. Автор: команда Linnex.
 - [Natasha](https://github.com/natasha/natasha) - Библиотека для решения базовых задач NLP для русского языка (токенизация, морфология, NER). Автор: Александр Кукушкин.
 
 ## Базы данных
